@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+
+  /* FIX: proper centering layout */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.pricing {
+  width: 300px;
+  background-color: #fff;
+
+  /* FIX: corrected property */
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+
+  border-radius: 12px;
+  padding: 20px;
+
+  /* improves spacing consistency */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.price {
+  font-size: 20px;
+  color: green;
+  margin: 0;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.features li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.btn {
+  background: blue;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+  /* FIX: full width button improves layout balance */
+  width: 100%;
+}
+
+.btn:hover {
+  background: darkblue;
+}
+</style>
+</head>
+
+<body>
+
+<div class="pricing">
+  <!-- FIX: proper closing tag -->
+  <h2 class="title">Basic Plan</h2>
+
+  <p class="price">$9.99 / month</p>
+
+  <ul class="features">
+    <li>1 GB Storage</li>
+    <li>Basic Support</li>
+    <li>All Core Features</li>
+  </ul>
+
+  <button class="btn">Start Trial</button>
+</div>
+
+</body>
+</html>
